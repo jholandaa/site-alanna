@@ -1,0 +1,1113 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feliz Aniversário, Meu Amor 💕</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&family=Jost:wght@200;300;400&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --rose:    #e8647a;
+      --rose-light: #f5a8b5;
+      --rose-pale: #fdeef1;
+      --blush:   #fff0f3;
+      --gold:    #c9a84c;
+      --gold-light: #f0dfa5;
+      --cream:   #fffdf9;
+      --dark:    #1a0a0e;
+      --text:    #3d1a22;
+      --muted:   #9e7080;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Jost', sans-serif;
+      background: var(--cream);
+      color: var(--text);
+      overflow-x: hidden;
+      cursor: default;
+    }
+
+    /* ─── PETALS ─── */
+    .petals-container {
+      position: fixed; inset: 0; pointer-events: none; z-index: 999; overflow: hidden;
+    }
+    .petal {
+      position: absolute; top: -40px;
+      width: 12px; height: 18px;
+      background: radial-gradient(ellipse at 30% 30%, #f9c6d0, #e8647a);
+      border-radius: 50% 0 50% 0;
+      opacity: 0;
+      animation: fall linear infinite;
+    }
+    @keyframes fall {
+      0%   { transform: translateY(-40px) rotate(0deg) scale(1);   opacity: 0; }
+      5%   { opacity: 0.75; }
+      95%  { opacity: 0.5; }
+      100% { transform: translateY(110vh) rotate(720deg) scale(0.6); opacity: 0; }
+    }
+
+    /* ─── HERO ─── */
+    .hero {
+      min-height: 100svh;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      text-align: center;
+      padding: 2rem 1.5rem;
+      position: relative;
+      background:
+        radial-gradient(ellipse 80% 60% at 50% 0%, #fddde3 0%, transparent 70%),
+        radial-gradient(ellipse 50% 40% at 80% 90%, #fde8c8 0%, transparent 60%),
+        var(--cream);
+      overflow: hidden;
+    }
+
+    .hero-ornament {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(0.65rem, 2vw, 0.75rem);
+      letter-spacing: 0.35em;
+      color: var(--gold);
+      text-transform: uppercase;
+      margin-bottom: 1.5rem;
+      opacity: 0;
+      animation: fadeUp 1s 0.3s ease forwards;
+    }
+
+    .hero h1 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(3rem, 14vw, 8rem);
+      font-weight: 300;
+      line-height: 1.05;
+      color: var(--rose);
+      letter-spacing: -0.02em;
+      opacity: 0;
+      animation: fadeUp 1.2s 0.6s ease forwards;
+    }
+
+    .hero h1 em {
+      display: block;
+      font-style: italic;
+      color: var(--dark);
+      font-size: 0.55em;
+      letter-spacing: 0.01em;
+    }
+
+    .hero-sub {
+      font-size: clamp(0.8rem, 2.5vw, 1rem);
+      font-weight: 200;
+      letter-spacing: 0.15em;
+      color: var(--muted);
+      margin-top: 1.5rem;
+      opacity: 0;
+      animation: fadeUp 1s 0.9s ease forwards;
+    }
+
+    .hero-divider {
+      display: flex; align-items: center; gap: 1rem;
+      margin: 2.5rem auto 0;
+      opacity: 0;
+      animation: fadeUp 1s 1.1s ease forwards;
+    }
+    .hero-divider span { width: 48px; height: 1px; background: var(--gold-light); }
+    .hero-divider .diamond {
+      width: 6px; height: 6px; background: var(--gold);
+      transform: rotate(45deg);
+    }
+
+    .scroll-hint {
+      position: absolute; bottom: 2rem;
+      font-size: 0.7rem; letter-spacing: 0.2em;
+      color: var(--rose-light);
+      text-transform: uppercase;
+      animation: bounce 2s 2s ease-in-out infinite;
+      opacity: 0;
+    }
+    @keyframes bounce {
+      0%, 100% { transform: translateY(0); opacity: 0.6; }
+      50% { transform: translateY(6px); opacity: 1; }
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(24px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ─── SECTIONS ─── */
+    section {
+      padding: clamp(3rem, 8vw, 6rem) clamp(1.2rem, 5vw, 2rem);
+      max-width: 680px;
+      margin: 0 auto;
+    }
+
+    .section-label {
+      font-size: 0.65rem;
+      letter-spacing: 0.4em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 1.2rem;
+      display: flex; align-items: center; gap: 12px;
+    }
+    .section-label::before {
+      content: ''; width: 28px; height: 1px; background: var(--gold);
+    }
+
+    .section-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(2rem, 7vw, 3.2rem);
+      font-weight: 300;
+      line-height: 1.15;
+      color: var(--dark);
+      margin-bottom: 2rem;
+    }
+    .section-title em { color: var(--rose); font-style: italic; }
+
+    /* ─── LETTER ─── */
+    .letter-wrap {
+      background: white;
+      border-left: 3px solid var(--rose-light);
+      padding: clamp(1.5rem, 5vw, 2.5rem);
+      border-radius: 0 12px 12px 0;
+      position: relative;
+      box-shadow: 0 4px 40px rgba(232,100,122,0.07);
+    }
+    .letter-wrap::before {
+      content: '\201C';
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 6rem;
+      color: var(--rose-pale);
+      position: absolute;
+      top: -10px; left: 12px;
+      line-height: 1;
+      pointer-events: none;
+    }
+
+    .letter-body {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(1.05rem, 3.5vw, 1.3rem);
+      font-weight: 400;
+      line-height: 1.9;
+      color: var(--text);
+      outline: none;
+    }
+    .letter-body[contenteditable]:focus {
+      background: #fff9fa;
+      border-radius: 4px;
+      padding: 4px;
+    }
+    .edit-tip {
+      font-size: 0.7rem; letter-spacing: 0.1em;
+      color: var(--rose-light);
+      text-align: right; margin-top: 0.8rem;
+      text-transform: uppercase;
+    }
+    .letter-sign {
+      margin-top: 1.5rem;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.2rem;
+      font-style: italic;
+      color: var(--rose);
+      text-align: right;
+      outline: none;
+    }
+
+    /* ─── PHOTOS ─── */
+    .photos-section { max-width: 100%; padding-left: 0; padding-right: 0; }
+    .photos-header { max-width: 680px; margin: 0 auto; padding: 0 clamp(1.2rem, 5vw, 2rem); margin-bottom: 2rem; }
+
+    .photos-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 4px;
+      max-width: 560px;
+      margin: 0 auto;
+      padding: 0 clamp(1.2rem, 4vw, 2rem);
+    }
+    @media (min-width: 480px) {
+      .photos-grid { grid-template-columns: repeat(3, 1fr); }
+    }
+
+    .photo-slot {
+      aspect-ratio: 1;
+      background: var(--rose-pale);
+      border: 1.5px dashed var(--rose-light);
+      border-radius: 8px;
+      display: flex; flex-direction: column;
+      align-items: center; justify-content: center;
+      gap: 6px; cursor: pointer;
+      transition: all 0.25s;
+      position: relative; overflow: hidden;
+    }
+    .photo-slot:hover { border-color: var(--rose); background: #fde0e5; }
+    .photo-slot .ps-icon { font-size: 1.4rem; }
+    .photo-slot .ps-label { font-size: 0.65rem; letter-spacing: 0.1em; color: var(--muted); text-transform: uppercase; }
+    .photo-slot img {
+      position: absolute; inset: 0; width: 100%; height: 100%;
+      object-fit: cover; border-radius: 6px;
+    }
+    .photo-slot .rm-btn {
+      display: none; position: absolute; top: 5px; right: 5px;
+      background: rgba(255,255,255,0.9); border: none; border-radius: 50%;
+      width: 22px; height: 22px; font-size: 12px; cursor: pointer;
+      align-items: center; justify-content: center; color: var(--rose);
+    }
+    .photo-slot:hover .rm-btn { display: flex; }
+    input[type=file] { display: none; }
+
+    /* ─── TIMELINE ─── */
+    .timeline { position: relative; margin-top: 0.5rem; }
+    .timeline::before {
+      content: ''; position: absolute;
+      left: 0; top: 8px; bottom: 8px; width: 1px;
+      background: linear-gradient(to bottom, transparent, var(--rose-light) 15%, var(--rose) 50%, var(--rose-light) 85%, transparent);
+    }
+
+    .tl-item {
+      display: flex; gap: 1.5rem; padding-left: 1.5rem;
+      position: relative; margin-bottom: 2rem;
+    }
+    .tl-dot {
+      position: absolute; left: -5px; top: 5px;
+      width: 11px; height: 11px;
+      background: var(--rose); border-radius: 50%;
+      border: 2px solid var(--cream);
+      box-shadow: 0 0 0 1px var(--rose);
+    }
+    .tl-content {}
+    .tl-date {
+      font-size: 0.65rem; letter-spacing: 0.25em; text-transform: uppercase;
+      color: var(--gold); margin-bottom: 3px;
+    }
+    .tl-event {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(1rem, 3.5vw, 1.2rem);
+      line-height: 1.5; color: var(--text);
+    }
+
+    .tl-add {
+      display: flex; flex-direction: column; gap: 8px;
+      margin-top: 1.5rem;
+    }
+    .tl-add-row { display: flex; gap: 8px; }
+    .tl-add input {
+      flex: 1; border: 1px solid var(--rose-light);
+      border-radius: 8px; padding: 10px 14px;
+      font-family: 'Jost', sans-serif;
+      font-size: 0.88rem; color: var(--text);
+      background: white; outline: none;
+      transition: border-color 0.2s;
+    }
+    .tl-add input:focus { border-color: var(--rose); }
+    .tl-add input.date-input { max-width: 140px; flex: none; }
+
+    .btn-rose {
+      background: var(--rose); color: white; border: none;
+      border-radius: 8px; padding: 10px 18px;
+      font-family: 'Jost', sans-serif;
+      font-size: 0.85rem; cursor: pointer;
+      transition: background 0.2s, transform 0.15s;
+      white-space: nowrap;
+    }
+    .btn-rose:hover { background: #d04d65; }
+    .btn-rose:active { transform: scale(0.97); }
+
+    /* ─── MUSIC ─── */
+    .music-card {
+      background: white;
+      border-radius: 16px;
+      padding: clamp(1.2rem, 4vw, 2rem);
+      box-shadow: 0 4px 40px rgba(232,100,122,0.07);
+    }
+    .music-item {
+      display: flex; align-items: center; gap: 14px;
+      padding: 12px 0; border-bottom: 1px solid var(--rose-pale);
+    }
+    .music-item:last-child { border-bottom: none; }
+    .music-num {
+      font-size: 0.7rem; color: var(--rose-light);
+      min-width: 20px; text-align: right;
+    }
+    .music-bars {
+      display: flex; align-items: flex-end; gap: 2px; height: 18px;
+    }
+    .music-bars span {
+      display: block; width: 3px; border-radius: 2px;
+      background: var(--rose); opacity: 0.5;
+    }
+    .music-bars span:nth-child(1) { height: 10px; }
+    .music-bars span:nth-child(2) { height: 16px; }
+    .music-bars span:nth-child(3) { height: 8px; }
+    .music-bars span:nth-child(4) { height: 14px; }
+    .music-info { flex: 1; }
+    .music-name {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.05rem; color: var(--text);
+    }
+    .music-artist { font-size: 0.78rem; color: var(--muted); margin-top: 1px; }
+
+    .music-add-row {
+      display: flex; gap: 8px; margin-top: 1.2rem; flex-wrap: wrap;
+    }
+    .music-add-row input {
+      flex: 1; min-width: 180px;
+      border: 1px solid var(--rose-light); border-radius: 8px;
+      padding: 10px 14px; font-family: 'Jost', sans-serif;
+      font-size: 0.88rem; color: var(--text);
+      background: white; outline: none;
+    }
+    .music-add-row input:focus { border-color: var(--rose); }
+
+    /* ─── REASONS ─── */
+    .reasons-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+    @media (min-width: 420px) {
+      .reasons-grid { grid-template-columns: 1fr 1fr; }
+    }
+
+    .reason-card {
+      background: white; border-radius: 12px;
+      padding: 1.2rem 1.4rem;
+      border: 1px solid var(--rose-pale);
+      position: relative; overflow: hidden;
+    }
+    .reason-card::before {
+      content: attr(data-num);
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 4.5rem; font-weight: 300;
+      color: var(--rose-pale);
+      position: absolute; right: 8px; top: -8px;
+      line-height: 1; pointer-events: none;
+    }
+    .reason-text {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.05rem; line-height: 1.6; color: var(--text);
+      position: relative; z-index: 1;
+      outline: none;
+    }
+    .reason-text[contenteditable]:focus { background: #fff9fa; border-radius: 4px; padding: 2px; }
+    .reasons-add { margin-top: 1rem; display: flex; gap: 8px; }
+    .reasons-add input {
+      flex: 1; border: 1px solid var(--rose-light); border-radius: 8px;
+      padding: 10px 14px; font-family: 'Jost', sans-serif;
+      font-size: 0.88rem; color: var(--text); background: white; outline: none;
+    }
+    .reasons-add input:focus { border-color: var(--rose); }
+
+    /* ─── FOOTER ─── */
+    .footer {
+      text-align: center;
+      padding: clamp(3rem, 10vw, 6rem) 1.5rem clamp(3rem, 8vw, 5rem);
+      background:
+        radial-gradient(ellipse 80% 60% at 50% 100%, #fddde3 0%, transparent 70%),
+        var(--cream);
+      position: relative;
+    }
+    .footer-rose {
+      font-size: 2.5rem; margin-bottom: 1rem;
+      animation: pulse 2s ease-in-out infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.12); }
+    }
+    .footer h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(1.8rem, 6vw, 3rem);
+      font-weight: 300; color: var(--rose);
+      font-style: italic; line-height: 1.2;
+    }
+    .footer-sub {
+      font-size: 0.8rem; letter-spacing: 0.2em;
+      color: var(--muted); margin-top: 1rem;
+      text-transform: uppercase;
+    }
+
+    /* ─── HORIZONTAL DIVIDER ─── */
+    .divider {
+      max-width: 680px; margin: 0 auto;
+      display: flex; align-items: center; gap: 1rem;
+      padding: 0 clamp(1.2rem, 5vw, 2rem);
+    }
+    .divider::before, .divider::after { content: ''; flex: 1; height: 1px; background: var(--rose-pale); }
+    .divider-sym { color: var(--rose-light); font-size: 1rem; }
+
+    /* ─── SCROLL REVEAL ─── */
+    .reveal {
+      opacity: 0; transform: translateY(30px);
+      transition: opacity 0.8s ease, transform 0.8s ease;
+    }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+
+    /* ─── CONFETTI BUTTON ─── */
+    .confetti-btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      margin-top: 2rem;
+      background: var(--rose); color: white;
+      border: none; border-radius: 40px;
+      padding: 14px 32px;
+      font-family: 'Jost', sans-serif;
+      font-size: 0.85rem; letter-spacing: 0.1em;
+      text-transform: uppercase; cursor: pointer;
+      transition: transform 0.2s, box-shadow 0.2s;
+      box-shadow: 0 6px 24px rgba(232,100,122,0.3);
+    }
+    .confetti-btn:hover { transform: translateY(-2px); box-shadow: 0 10px 32px rgba(232,100,122,0.4); }
+    .confetti-btn:active { transform: translateY(0); }
+
+    /* ─── CONFETTI ─── */
+    .confetti-piece {
+      position: fixed; pointer-events: none; z-index: 9999;
+      width: 8px; height: 8px; border-radius: 2px;
+      animation: confettifall 2.5s ease-out forwards;
+    }
+    @keyframes confettifall {
+      0% { transform: translateY(-10px) rotate(0deg); opacity: 1; }
+      100% { transform: translateY(100vh) rotate(720deg); opacity: 0; }
+    }
+
+   .photo-item {
+  width: 220px;
+  height: 220px;
+  overflow: hidden;
+  border-radius: 15px;
+}
+
+.photo-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.story-content {
+  max-width: 700px;
+  margin: 0 auto;
+  text-align: center;
+  line-height: 1.6;
+  font-size: 1.1rem;
+}
+
+.story-content p {
+  margin-bottom: 15px;
+}
+
+.music-text {
+  max-width: 600px;
+  margin: 0 auto 20px;
+  text-align: center;
+  line-height: 1.6;
+}
+
+.music-list {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  align-items: center;
+}
+
+.music-item {
+  text-align: center;
+}
+
+.music-caption {
+  max-width: 400px;
+  margin-bottom: 10px;
+  font-size: 0.95rem;
+}
+
+.music-item iframe {
+  width: 300px;
+  height: 170px;
+  border-radius: 12px;
+}
+
+.music-final {
+  margin-top: 20px;
+  text-align: center;
+  font-size: 1rem;
+}
+
+.music-intro {
+  text-align: center;
+  padding: 40px 20px;
+  cursor: pointer;
+}
+
+.music-intro-text {
+  max-width: 500px;
+  margin: 15px auto;
+  line-height: 1.6;
+  font-size: 1rem;
+  opacity: 0.8;
+}
+
+  </style>
+</head>
+<body>
+
+  <!-- Falling petals -->
+  <div class="petals-container" id="petals"></div>
+
+  <!-- ═══ MÚSICA INICIAL ═══ -->
+<section class="music-intro reveal" onclick="iniciarMusica()">
+  <p class="section-label">uma surpresa pra você</p>
+  <h2 class="section-title">Antes de tudo… <em>escuta isso</em></h2>
+
+  <p class="music-intro-text">
+    Essa música diz muito sobre o que eu sinto por você…  
+    então aperta em qualquer lugar aqui e deixa ela tocar ❤️
+  </p>
+</section>
+
+<!-- ÁUDIO -->
+<audio id="bg-music" loop>
+  <source src="musica.mp3" type="audio/mp3">
+</audio>
+
+
+
+  <!-- ═══ HERO ═══ -->
+  <div class="hero">
+    <p class="hero-ornament">✦ Para você, com todo o meu amor ✦</p>
+    <h1>
+      Feliz<br>Aniversário
+      <em id="hero-name" contenteditable="true" style="outline:none; cursor:text;"
+        title="Clique para editar o nome">
+        meu amor
+      </em>
+    </h1>
+    <p class="hero-sub" id="hero-date" contenteditable="true" style="outline:none; cursor:text;"
+      title="Clique para editar a data">
+      Hoje é o dia mais especial do ano — o seu
+    </p>
+    <div class="hero-divider">
+      <span></span><div class="diamond"></div><span></span>
+    </div>
+    <p class="scroll-hint">↓ &nbsp; role para baixo</p>
+  </div>
+
+  <!-- ═══ CARTA ═══ -->
+<section class="reveal">
+  <p class="section-label">do fundo do coração</p>
+  <h2 class="section-title">Você me disse que gostava de cartas, aqui vai mais uma. <br>só <em>para você</em></h2>
+  <div class="letter-wrap">
+    <div class="letter-body">
+  Meu amor, Alanna,
+
+  Hoje é o seu dia… mas, sendo sincera, qualquer dia ao seu lado já se torna especial pra mim.
+  Eu só queria aproveitar esse momento pra te lembrar do quanto você é importante,
+  do quanto você significa na minha vida.
+
+  Eu nem sei explicar direito quando tudo começou a ficar tão intenso assim,
+  só sei que, aos poucos, você foi ocupando um espaço enorme dentro de mim…
+  e quando eu percebi, já era você.
+  Sempre foi você.
+
+  Eu amo o seu jeito, a sua força, a forma como você se destaca sem nem perceber.
+  Amo o seu sorriso, o seu olhar, as suas manias…
+  você tem algo que é só seu, e que me prende de um jeito que eu não sei explicar.
+
+  Você me faz bem. De verdade.
+  Me traz paz, me faz rir, me faz sentir leve…
+  e ao mesmo tempo me faz sentir tudo de uma forma muito mais intensa.
+
+  Ter você na minha vida é um presente que eu agradeço todos os dias.
+  E mais do que isso… é uma escolha que eu faria de novo, e de novo, e de novo.
+
+  Hoje eu só quero que você sinta, mesmo que um pouquinho,
+  tudo o que eu sinto por você.
+
+  Feliz aniversário, meu amor.
+  Que a sua vida seja cheia de coisas boas…
+  e que eu possa estar ao seu lado em cada uma delas.
+
+  Eu te amo muito ❤️
+</div>
+<div class="letter-sign" id="letter-sign" contenteditable="true" style="outline:none; cursor:text;">
+        Com todo o meu amor ♡
+      </div>
+    </div>
+  </section>
+
+  <div class="divider reveal"><span class="divider-sym">♡</span></div>
+
+  <!-- ═══ RAZÕES ═══ -->
+  <section class="reveal">
+    <p class="section-label">porque te amo</p>
+    <h2 class="section-title"><em>Razões</em> pelas quais<br>eu te amo</h2>
+   <div class="reasons-grid">
+
+ <div class="reason-card">
+  <div class="reason-text">
+    Eu amo o seu jeito forte, mesmo quando você acha que não está sendo
+  </div>
+</div>
+
+<div class="reason-card">
+  <div class="reason-text">
+    Eu amo como você se destaca sem precisar forçar nada
+  </div>
+</div>
+
+<div class="reason-card">
+  <div class="reason-text">
+    Eu amo o seu sorriso, porque ele muda completamente o meu dia
+  </div>
+</div>
+
+<div class="reason-card">
+  <div class="reason-text">
+    Eu amo o seu olhar, porque nele eu encontro paz
+  </div>
+</div>
+
+<div class="reason-card">
+  <div class="reason-text">
+    Eu amo a forma como você cuida de mim, até nos pequenos detalhes
+  </div>
+</div>
+
+<div class="reason-card">
+  <div class="reason-text">
+    Eu amo o jeito que você me faz rir, mesmo quando eu não quero
+  </div>
+</div>
+
+<div class="reason-card">
+  <div class="reason-text">
+    Eu amo como qualquer momento com você se torna especial
+  </div>
+</div>
+
+<div class="reason-card">
+  <div class="reason-text">
+    Eu amo como você me faz sentir segura só por estar ao meu lado
+  </div>
+</div>
+
+<div class="reason-card">
+  <div class="reason-text">
+    Eu amo o seu jeito único de ser, que ninguém mais tem
+  </div>
+</div>
+
+<div class="reason-card">
+  <div class="reason-text">
+    Eu amo como você consegue ser tudo o que eu preciso sem nem tentar
+  </div>
+</div>
+
+<div class="reason-card">
+  <div class="reason-text">
+    Eu amo como você entrou na minha vida e mudou tudo de um jeito tão bonito
+  </div>
+</div>
+
+<div class="reason-card">
+  <div class="reason-text">
+    Eu amo nós duas… do jeitinho que somos
+  </div>
+</div>
+
+<div class="reason-card">
+  <div class="reason-text">
+   Amor..eu poderia passar 1 ano aqui e ainda nao conseguiria expressar tudo o que eu sinto...voce é a melhor coisa que me aconteceu e eu sou muito grata por ter voce na minha vida...eu te amo demais, demais mesmo!
+  </div>
+</div>
+  </section>
+
+  <div class="divider reveal"><span class="divider-sym">♡</span></div>
+
+  <!-- ═══ FOTOS ═══ -->
+  <section class="photos-section reveal">
+    <div class="photos-header">
+      <p class="section-label">nossa história em imagens</p>
+      <h2 class="section-title">Algumas das nossas <em>memórias</em><br>favoritas</h2>
+    </div>
+   <div class="photos-grid">
+
+  <div class="photo-item">
+    <img src="img/foto1.jpg" style="border-radius:15px;">
+  </div>
+
+  <div class="photo-item">
+    <img src="img/foto2.jpg" style="border-radius:15px;">
+  </div>
+
+  <div class="photo-item">
+    <img src="img/foto3.jpg"  style="border-radius:15px;">
+  </div>
+
+  <div class="photo-item">
+    <img src="img/foto4.jpg" style="border-radius:15px;">
+  </div>
+
+  <div class="photo-item">
+    <img src="img/foto5.jpg" style="border-radius:15px;">
+  </div>
+
+  <div class="photo-item">
+    <img src="img/foto6.jpg" style="border-radius:15px;">
+  </div>
+
+  <div class="photo-item">
+    <img src="img/foto7.jpg" style="border-radius:15px;">
+  </div>
+    <div class="photo-item">
+    <img src="img/foto8.jpg"  style="border-radius:15px;">
+    </div>
+    <div class="photo-item">
+    <img src="img/foto9.jpg" style="border-radius:15px;">
+</div>
+  </section>
+
+  <div class="divider reveal" style="margin-top:2rem"><span class="divider-sym">♡</span></div>
+
+  <!-- ═══ TIMELINE ═══ -->
+  <section class="reveal">
+   <section class="story-section reveal">
+  <p class="section-label">nossa jornada</p>
+  <h2 class="section-title">A nossa <em>história</em></h2>
+
+  <div class="story-content">
+    <div class="story-content">
+  <p>
+    Meu amor,
+  </p>
+
+  <p>
+    Eu fico pensando em como tudo começou… e sempre volto lá no Sest Senat,
+    no dia em que eu te vi pela primeira vez. Desde o início, você já me chamava atenção
+    de um jeito diferente. Não era só aparência, era o seu jeito, sua presença…
+    você se destacava naturalmente, e eu percebi isso desde o começo.
+  </p>
+
+  <p>
+    A gente chegou a se aproximar uma vez, mas acabou se afastando.
+    Só que, de alguma forma, a vida fez a gente se encontrar de novo…
+    e dessa vez foi diferente. Foi leve, foi natural, foi intenso.
+    E quando eu percebi, a gente já não se desgrudava mais.
+  </p>
+
+  <p>
+    Eu nunca vou esquecer do nosso primeiro beijo.
+    No cinema, vendo um filme de terror… mas a verdade é que eu nem consegui
+    prestar atenção em nada. Meu foco não tava ali.
+    Era você. Só você.
+  </p>
+
+  <p>
+    E do nada, no meio de um momento totalmente aleatório,
+    no dia que o Flamengo ganhou a Libertadores,
+    eu te pedi em namoro. Foi no impulso mesmo, sem planejar nada…
+    mas com o coração já decidido.
+  </p>
+
+  <p>
+    E aí você veio e fez tudo ficar ainda mais especial.
+    O seu pedido… com aliança, buquê, jantar…
+    foi simplesmente perfeito. Foi lindo de um jeito que eu nem sei explicar direito,
+    só sei sentir.
+  </p>
+
+  <p>
+    Desde então, a gente vem construindo a nossa história do nosso jeito,
+    com nossos momentos, nossas risadas, nossas fases…
+    e tudo isso só me faz ter mais certeza ainda de que é você.
+  </p>
+
+  <p>
+    E se eu pudesse escolher de novo,
+    em qualquer cenário, em qualquer versão da vida…
+    eu escolheria você.
+  </p>
+
+  <p>
+    Eu te amo ❤️
+  </p>
+</div>
+  </div>
+</section>
+  </section>
+
+  <div class="divider reveal"><span class="divider-sym">♡</span></div>
+
+ <div class="music-list">
+
+  <div class="music-item">
+    <p class="music-caption">
+      Essa sempre vai ser especial… lembra do início? que a gente sempre se provocava com essa? 
+    </p>
+    <iframe 
+      src="https://www.youtube.com/embed/nuAYq6sWqVk"
+      frameborder="0"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+      allowfullscreen>
+    </iframe>
+  </div>
+
+  <div class="music-item">
+    <p class="music-caption">
+      E essa, amor... mesmo no início também eu sempre tive certeza que é você. Essa música é linda e diz tudo que eu ainda não tinha coragem de falar.
+    </p>
+    <iframe 
+      src="https://www.youtube.com/embed/r73ANL4ecnE"
+      frameborder="0"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+      allowfullscreen>
+    </iframe>
+  </div>
+
+  <div class="music-item">
+    <p class="music-caption">
+      E essa… é impossível escutar algum forró romântico sem lembrar de você, e foi difícil escolher só uma, mas essa é exatamente como eu também sempre me senti em relação a nós duas.
+    </p>
+    <iframe 
+      src="https://www.youtube.com/embed/TdFwS9uGRdE"
+      frameborder="0"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+      allowfullscreen>
+    </iframe>
+  </div>
+
+</div>
+  <p class="music-final">
+    No final, não são só músicas…  
+    são pedaços da nossa história espalhados em forma de som. ❤️
+  </p>
+</section>
+
+
+  <!-- ═══ FOOTER ═══ -->
+  <div class="divider reveal"><span class="divider-sym">♡</span></div>
+  <div class="footer reveal">
+    <div class="footer-rose">♡</div>
+    <h2 id="footer-msg" contenteditable="true" style="outline:none; cursor:text;">
+      Te amo hoje,<br>amanhã e sempre.
+    </h2>
+    <p class="footer-sub" id="footer-sub" contenteditable="true" style="outline:none; cursor:text;">
+      Feliz aniversário, meu amor ✦
+    </p>
+    <button class="confetti-btn" onclick="launchConfetti()">
+      🎉 Celebrar!
+    </button>
+  </div>
+
+  <script>
+    // ── PETALS ──
+    const petalContainer = document.getElementById('petals');
+    const PETAL_COUNT = 18;
+    for (let i = 0; i < PETAL_COUNT; i++) {
+      const p = document.createElement('div');
+      p.className = 'petal';
+      const size = 8 + Math.random() * 10;
+      p.style.cssText = `
+        left: ${Math.random() * 100}%;
+        width: ${size}px;
+        height: ${size * 1.5}px;
+        animation-duration: ${6 + Math.random() * 10}s;
+        animation-delay: ${Math.random() * 12}s;
+        opacity: 0;
+        border-radius: ${Math.random() > 0.5 ? '50% 0 50% 0' : '0 50% 0 50%'};
+      `;
+      petalContainer.appendChild(p);
+    }
+
+    // ── SCROLL REVEAL ──
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+    // ── REASONS ──
+    const defaultReasons = [
+      "Pelo seu sorriso que ilumina qualquer ambiente",
+      "Pela forma como me olha e faz tudo fazer sentido",
+      "Por ser minha paz nos dias difíceis",
+      "Pelo seu jeito único de ver o mundo",
+      "Por cada abraço que me faz sentir em casa",
+      "Por ser exatamente quem você é"
+    ];
+    let reasons = [...defaultReasons];
+
+    function renderReasons() {
+      const grid = document.getElementById('reasons-grid');
+      grid.innerHTML = reasons.map((r, i) => `
+        <div class="reason-card" data-num="${i + 1}">
+          <div class="reason-text" contenteditable="true">${r}</div>
+        </div>
+      `).join('');
+    }
+
+    function addReason() {
+      const input = document.getElementById('reason-input');
+      const val = input.value.trim();
+      if (!val) return;
+      reasons.push(val);
+      input.value = '';
+      renderReasons();
+    }
+
+    // ── TIMELINE ──
+    const defaultTimeline = [
+      { date: "O começo de tudo", event: "O dia em que te conheci e o mundo ficou mais bonito ♡" },
+      { date: "Nosso primeiro beijo", event: "Aquele momento que quero reviver para sempre..." },
+      { date: "Hoje — seu aniversário", event: "Mais um ano de você, mais um ano de nós ♡" }
+    ];
+    let timeline = [...defaultTimeline];
+
+    function renderTimeline() {
+      const el = document.getElementById('timeline');
+      el.innerHTML = timeline.map(item => `
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-content">
+            <div class="tl-date">${item.date}</div>
+            <div class="tl-event">${item.event}</div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function addTimeline() {
+      const date = document.getElementById('tl-date').value.trim();
+      const event = document.getElementById('tl-event').value.trim();
+      if (!date || !event) return;
+      timeline.push({ date, event });
+      document.getElementById('tl-date').value = '';
+      document.getElementById('tl-event').value = '';
+      renderTimeline();
+    }
+
+    // ── MUSIC ──
+    const defaultMusics = [
+      { name: "Perfect", artist: "Ed Sheeran" },
+      { name: "Can't Help Falling in Love", artist: "Elvis Presley" },
+      { name: "All of Me", artist: "John Legend" },
+      { name: "A Thousand Years", artist: "Christina Perri" }
+    ];
+    let musics = [...defaultMusics];
+
+    function renderMusic() {
+      const list = document.getElementById('music-list');
+      list.innerHTML = musics.map((m, i) => `
+        <div class="music-item">
+          <span class="music-num">${String(i + 1).padStart(2, '0')}</span>
+          <div class="music-bars">
+            <span></span><span></span><span></span><span></span>
+          </div>
+          <div class="music-info">
+            <div class="music-name">${m.name}</div>
+            ${m.artist ? `<div class="music-artist">${m.artist}</div>` : ''}
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function addMusic() {
+      const input = document.getElementById('music-input');
+      const val = input.value.trim();
+      if (!val) return;
+      const sep = val.includes('–') ? '–' : '-';
+      const parts = val.split(sep).map(s => s.trim());
+      musics.push({ name: parts[0], artist: parts[1] || '' });
+      input.value = '';
+      renderMusic();
+    }
+
+    // ── PHOTOS ──
+    const SLOTS = 6;
+    let currentSlot = null;
+
+    function renderPhotos() {
+      const grid = document.getElementById('photos-grid');
+      grid.innerHTML = '';
+      for (let i = 0; i < SLOTS; i++) {
+        const slot = document.createElement('div');
+        slot.className = 'photo-slot';
+        slot.innerHTML = `<span class="ps-icon">📷</span><span class="ps-label">Adicionar</span>`;
+        slot.addEventListener('click', () => { currentSlot = i; document.getElementById('file-input').click(); });
+        grid.appendChild(slot);
+      }
+    }
+
+    document.getElementById('file-input').addEventListener('change', function (e) {
+      const file = e.target.files[0];
+      if (!file || currentSlot === null) return;
+      const reader = new FileReader();
+      reader.onload = ev => {
+        const slots = document.querySelectorAll('.photo-slot');
+        const slot = slots[currentSlot];
+        slot.innerHTML = `
+          <img src="${ev.target.result}" alt="nossa foto">
+          <button class="rm-btn" onclick="removePhoto(event,${currentSlot})">✕</button>
+        `;
+        slot.style.cursor = 'default';
+        slot.replaceWith(slot); // force re-render without click
+        document.querySelectorAll('.photo-slot')[currentSlot].innerHTML = `
+          <img src="${ev.target.result}" alt="nossa foto">
+          <button class="rm-btn" onclick="removePhoto(event,${currentSlot})">✕</button>
+        `;
+      };
+      reader.readAsDataURL(file);
+      this.value = '';
+    });
+
+    function removePhoto(e, i) {
+      e.stopPropagation();
+      const slot = document.querySelectorAll('.photo-slot')[i];
+      slot.innerHTML = `<span class="ps-icon">📷</span><span class="ps-label">Adicionar</span>`;
+      slot.addEventListener('click', () => { currentSlot = i; document.getElementById('file-input').click(); });
+    }
+
+    // ── CONFETTI ──
+    function launchConfetti() {
+      const colors = ['#e8647a','#f5a8b5','#c9a84c','#f0dfa5','#fff0f3','#fddde3'];
+      for (let i = 0; i < 80; i++) {
+        setTimeout(() => {
+          const c = document.createElement('div');
+          c.className = 'confetti-piece';
+          c.style.cssText = `
+            left: ${Math.random() * 100}vw;
+            top: 0;
+            background: ${colors[Math.floor(Math.random() * colors.length)]};
+            width: ${6 + Math.random() * 6}px;
+            height: ${6 + Math.random() * 6}px;
+            border-radius: ${Math.random() > 0.5 ? '50%' : '2px'};
+            animation-duration: ${1.5 + Math.random() * 2}s;
+            animation-delay: ${Math.random() * 0.5}s;
+          `;
+          document.body.appendChild(c);
+          setTimeout(() => c.remove(), 3500);
+        }, i * 18);
+      }
+    }
+
+    // ── INIT ──
+    renderReasons();
+    renderTimeline();
+    renderMusic();
+    renderPhotos();
+  </script>
+
+  <script>
+  const music = document.getElementById("bg-music");
+
+  function iniciarMusica() {
+    music.volume = 0.3;
+    music.play();
+  }
+
+  function pararMusica() {
+    music.pause();
+  }
+</script>
+
+</body>
+</html>
